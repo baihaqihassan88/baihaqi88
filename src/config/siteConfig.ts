@@ -48,8 +48,8 @@ export const siteConfig = {
     bigIdea: 'Jangan tunggu sampai kita perlukan sumber pendapatan kedua, baru kita mula mencarinya.',
   },
   contact: {
-    // Format antarabangsa tanpa tanda '+' atau ruang (contoh: 60123456789)
-    whatsappNumber: '60123456789',
+    // Format antarabangsa tanpa tanda '+' atau ruang (contoh: 60139383262)
+    whatsappNumber: '60139383262',
     defaultWhatsappMessage:
       'Assalamualaikum Dr. Baihaqi. Saya berminat nak tahu lebih lanjut tentang peluang bisnes Amway.',
     mentorNames: 'Dr. Baihaqi & Aisyah',
